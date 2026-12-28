@@ -1,0 +1,15 @@
+# KNHANES data may not be redistributed: never commit survey files or derived data
+*.sas7bdat
+*.sav
+*.dta
+*.xpt
+*.XPT
+*.csv
+*.parquet
+*.zip
+data/
+outputs/
+results_*/
+cache/
+.ipynb_checkpoints/
+__pycache__/
