@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "APTA: auditing the predictive transportability of an obesity–depression model across national health surveys"
+version: v6.0-locked
+date-released: 2026-12-28
+license: MIT
+repository-code: "https://github.com/lamia13Alg/obesity-depression-transport"
+authors:
+  - family-names: "Kazi Tani"
+    given-names: "Lamia Fatiha"
+    orcid: "https://orcid.org/0000-0003-1948-2081"
+    affiliation: "Biomedical Engineering Department, Abou Bekr Belkaid University, Tlemcen, Algeria"
+  - family-names: "Kazi Tani"
+    given-names: "Mohammed Yassine"
+    orcid: "https://orcid.org/0009-0002-3490-9805"
+    affiliation: "École Supérieure en Informatique, Sidi Bel Abbès, Algeria"
+  - family-names: "Hamza Cherif"
+    given-names: "Souaad"
+    orcid: "https://orcid.org/0000-0002-4733-197X"
+    affiliation: "Biomedical Engineering Department, Abou Bekr Belkaid University, Tlemcen, Algeria"
